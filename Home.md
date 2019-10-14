@@ -65,5 +65,5 @@ Here you will find all the useful resources to start developing scripts in ArkSc
 
 ### **Projects using Ark**
 
-**[GameEngine2](https://gitlab.com/42facts/engine):** a C++ game engine based on the SFML, providing multiple scripting languages (including ArkScript)  
-**[Arkscript-Calculator](https://github.com/Natendrtfm/Arkscript-Calculator):** a simple calculator in Ark
+**[GameEngine2](https://gitlab.com/42facts/engine):** A C++ game engine based on the SFML, providing multiple scripting languages (including ArkScript).  
+**[Arkscript-Calculator](https://github.com/Natendrtfm/Arkscript-Calculator):** A simple calculator in Ark.
