@@ -50,7 +50,7 @@ Here you will find all the useful resources to start developing scripts in ArkSc
 1. [Adding Ark to your project](Embedding#adding-ark-to-your-project)
 1. [Using Ark](Embedding#using-ark)
    * [Adding your own functions in Ark](Embedding#adding-your-own-functions-in-ark)
-   * [Details on the Value type](Embedding#details-on-the-value-type)
+   * [Details on the Value type](Embedding#details-on-the-value-type)  
 [Creating plugins](Embedding#creating-plugins)
 
 ### **Contributing**
